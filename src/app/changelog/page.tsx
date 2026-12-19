@@ -11,8 +11,8 @@ export default function Changelog() {
     </div></div>
 
     <div className="mx-auto w-[calc(100%-48px)] max-w-[1120px] max-[600px]:w-[calc(100%-36px)] page-section legal-copy">
-      <section><h2>Unreleased (upcoming)</h2>
-        <p>Changes merged on <code>main</code> and queued for the next npm release.</p>
+      <section><h2>0.1.3 &mdash; 2026-12-19</h2>
+        <p>Guided setup, built-in Cloudflare quick tunnel, 8 new MCP tools, and documentation polish.</p>
         <ul className="mt-3 max-w-[690px] list-disc space-y-2 pl-5 text-[14px] leading-[1.8] text-[#627168]">
           <li>Add <code>rynster init</code> setup wizard to create a safe <code>agent.config.json</code>, detect <code>package.json</code> scripts as structured commands, register a project, and print copy-paste MCP client config.</li>
           <li>Add <code>rynster start --tunnel cloudflared</code> built-in quick-tunnel helper (loopback-only, <code>shell: false</code>, automatic HTTPS origin configuration, and clean shutdown).</li>

@@ -14,7 +14,7 @@ export const guideSteps: GuideStep[] = [
     title: "Register your project",
     body: "Point Rynster at the folder you want Claude to work on, then list your projects to confirm it was added.",
     commands: ["rynster register <project-name> <project-path>", "rynster projects"],
-    tip: "In the upcoming release, you can also run `rynster init <project-path>` to create a safe agent.config.json, detect package.json checks, and print your MCP client config in one step.",
+    tip: "You can also run `rynster init <project-path>` to create a safe agent.config.json, detect package.json checks, and print your MCP client config in one step.",
     image: { src: "/guide/screens/01-register.webp", alt: "Terminal showing the rynster register command succeeding and rynster projects listing the registered project", width: 1723, height: 228 },
   },
   {
@@ -22,7 +22,7 @@ export const guideSteps: GuideStep[] = [
     title: "Start a public tunnel",
     body: "Claude needs a public HTTPS address to reach Rynster on your machine. In a new terminal, tunnel to Rynster’s local port and copy the https URL it prints.",
     commands: ["cloudflared tunnel --url http://127.0.0.1:3333"],
-    tip: "Any tunnel provider works. This example uses Cloudflare’s free quick tunnel, which has no uptime guarantee and gives you a new URL every run. The port must match the MCP Endpoint Rynster prints in the next step. In the upcoming release, `rynster start <project-name> --tunnel cloudflared` combines Steps 2 and 3 into one command.",
+    tip: "Any tunnel provider works. This example uses Cloudflare’s free quick tunnel, which has no uptime guarantee and gives you a new URL every run. The port must match the MCP Endpoint Rynster prints in the next step. You can also run `rynster start <project-name> --tunnel cloudflared` to combine Steps 2 and 3 into one command.",
     image: { src: "/guide/screens/02-tunnel.webp", alt: "Terminal showing cloudflared creating a quick tunnel and printing its public URL", width: 1650, height: 326 },
   },
   {
