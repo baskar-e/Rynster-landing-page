@@ -22,7 +22,7 @@ export default function Security() {
 
       <section><h2>3. Project files and credentials</h2>
         <p>Project paths are checked against the registered project, including symlink escapes. Reads, searches, project trees, and Git tools apply protections to credential patterns, Rynster configuration, active OAuth and audit storage, and sensitive directories including <code>.agent</code>, <code>.rynster</code>, <code>.aws</code>, <code>.ssh</code>, <code>.codex</code>, <code>.agents</code>, <code>.idea</code>, and <code>.vscode</code>. The <code>protectedFiles</code> setting lets you add local paths or patterns.</p>
-        <p>Patch operations reject symlink paths and linked targets, check the file and parent-directory identities before and after approval, and write through an atomic replacement. These measures reduce path-substitution and stale-edit risks. They are not kernel-level compare-and-swap protection against an unrestricted local process racing the final write.</p>
+        <p>Patch operations reject symlink paths and linked targets, check the file and parent-directory identities before and after approval, and write through an atomic replacement. In the upcoming release, <code>project_batch_patch</code> validates and re-verifies every file before writing under one combined diff and approval, <code>project_create</code> and <code>project_move</code> refuse overwrites and symlink escapes, and <code>project_delete</code> is denied by default and never bypassed by session-wide write approval. These measures reduce path-substitution and stale-edit risks. They are not kernel-level compare-and-swap protection against an unrestricted local process racing the final write.</p>
       </section>
 
       <section><h2>4. Command execution</h2>
@@ -33,7 +33,7 @@ export default function Security() {
 
       <section><h2>5. Local and remote connections</h2>
         <p>Local stdio is intended for a client running on the same computer. HTTP MCP connections require an owner bearer token or a valid OAuth grant. Grants authorize one project and are bound to its canonical root identity. Origin checks reject null or untrusted origins, CORS does not use a wildcard, and credentials in URL queries are not accepted.</p>
-        <p>Rynster does not include a tunnel. If you choose remote access, you must configure and protect your own HTTPS tunnel. Authentication remains required; a tunnel encrypts transport but does not replace Rynster’s access checks. Exposing a local service beyond your computer adds risk.</p>
+        <p>Rynster 0.1.2 does not include a tunnel; the upcoming release adds <code>rynster start --tunnel cloudflared</code> (loopback-only, launched with <code>shell: false</code>, validated quick-tunnel HTTPS origin, clean shutdown on unexpected exit). If you choose remote access, keep your HTTPS tunnel protected. Authentication remains required; a tunnel encrypts transport but does not replace Rynster’s access checks. Exposing a local service beyond your computer adds risk.</p>
         <p>Inspect and revoke client grants with <code>rynster oauth grants</code> and <code>rynster oauth revoke &lt;grant-id&gt;</code>. These local commands do not revoke the separate owner credential.</p>
       </section>
 

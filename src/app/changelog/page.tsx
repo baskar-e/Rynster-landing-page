@@ -11,6 +11,16 @@ export default function Changelog() {
     </div></div>
 
     <div className="mx-auto w-[calc(100%-48px)] max-w-[1120px] max-[600px]:w-[calc(100%-36px)] page-section legal-copy">
+      <section><h2>Unreleased (upcoming)</h2>
+        <p>Changes merged on <code>main</code> and queued for the next npm release.</p>
+        <ul className="mt-3 max-w-[690px] list-disc space-y-2 pl-5 text-[14px] leading-[1.8] text-[#627168]">
+          <li>Add <code>rynster init</code> setup wizard to create a safe <code>agent.config.json</code>, detect <code>package.json</code> scripts as structured commands, register a project, and print copy-paste MCP client config.</li>
+          <li>Add <code>rynster start --tunnel cloudflared</code> built-in quick-tunnel helper (loopback-only, <code>shell: false</code>, automatic HTTPS origin configuration, and clean shutdown).</li>
+          <li>Add 8 MCP tools (24 total): <code>project_batch_patch</code>, <code>project_read_many</code>, <code>project_find_files</code>, <code>git_log</code>, <code>git_branches</code>, <code>project_create</code>, <code>project_move</code>, and <code>project_delete</code>.</li>
+          <li>Add root <code>SECURITY.md</code>, document <code>rynster status</code> / <code>rynster unregister</code> and the expanded secret blocklist, and point npm README/homepage links to this website.</li>
+        </ul>
+      </section>
+
       <section><h2>0.1.2 &mdash; 2026-11-06</h2>
         <p>Documentation and dependency maintenance. No change to supported runtimes or the permission model.</p>
         <ul className="mt-3 max-w-[690px] list-disc space-y-2 pl-5 text-[14px] leading-[1.8] text-[#627168]">
