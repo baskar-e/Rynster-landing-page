@@ -5,14 +5,14 @@ export const metadata = { title: "Security" };
 export default function Security() {
   return <>
     <div className="page-hero"><div className="mx-auto w-[calc(100%-48px)] max-w-[1120px] max-[600px]:w-[calc(100%-36px)]">
-      <div className="eyebrow">Security / Rynster Local 0.1.1</div>
+      <div className="eyebrow">Security / Rynster Local 0.1.2</div>
       <h1>Local control.<br />Clear boundaries.</h1>
       <p>Rynster Local runs on your computer and gives compatible AI clients permission-controlled access to registered projects. It is not a sandbox. Read the limits as well as the protections.</p>
     </div></div>
 
     <div className="mx-auto w-[calc(100%-48px)] max-w-[1120px] max-[600px]:w-[calc(100%-36px)] page-section legal-copy">
       <section><h2>1. Scope and threat model</h2>
-        <p>This page describes the published npm package <code>rynster@0.1.1</code>. Rynster runs on your own computer; this release has no Rynster-hosted service. The security model trusts you, the operating-system user, and the project code you approve. It does not defend against a malicious process already running as you.</p>
+        <p>This page describes the published npm package <code>rynster@0.1.2</code>. Rynster runs on your own computer; this release has no Rynster-hosted service. The security model trusts you, the operating-system user, and the project code you approve. It does not defend against a malicious process already running as you.</p>
       </section>
 
       <section><h2>2. Permissions and approvals</h2>
@@ -21,7 +21,7 @@ export default function Security() {
       </section>
 
       <section><h2>3. Project files and credentials</h2>
-        <p>Project paths are checked against the registered project, including symlink escapes. Reads, searches, project trees, and Git tools apply protections to credential patterns, Rynster configuration, active OAuth and audit storage, and sensitive directories including <code>.agent</code>, <code>.rynster</code>, <code>.aws</code>, <code>.ssh</code>, <code>.codex</code>, and <code>.agents</code>. The <code>protectedFiles</code> setting lets you add local paths or patterns.</p>
+        <p>Project paths are checked against the registered project, including symlink escapes. Reads, searches, project trees, and Git tools apply protections to credential patterns, Rynster configuration, active OAuth and audit storage, and sensitive directories including <code>.agent</code>, <code>.rynster</code>, <code>.aws</code>, <code>.ssh</code>, <code>.codex</code>, <code>.agents</code>, <code>.idea</code>, and <code>.vscode</code>. The <code>protectedFiles</code> setting lets you add local paths or patterns.</p>
         <p>Patch operations reject symlink paths and linked targets, check the file and parent-directory identities before and after approval, and write through an atomic replacement. These measures reduce path-substitution and stale-edit risks. They are not kernel-level compare-and-swap protection against an unrestricted local process racing the final write.</p>
       </section>
 

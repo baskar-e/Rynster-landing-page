@@ -7,12 +7,12 @@ export default function Privacy() {
     <div className="page-hero"><div className="mx-auto w-[calc(100%-48px)] max-w-[1120px] max-[600px]:w-[calc(100%-36px)]">
       <div className="eyebrow">Privacy / Rynster</div>
       <h1>Privacy by design.<br />Your projects stay yours.</h1>
-      <p>This notice explains how the Rynster website and Rynster Local handle information. Local product details below are based on the published npm release 0.1.1. Future hosted services may have separate terms.</p>
+      <p>This notice explains how the Rynster website and Rynster Local handle information. Local product details below are based on the published npm release 0.1.2. Future hosted services may have separate terms.</p>
     </div></div>
 
     <div className="mx-auto w-[calc(100%-48px)] max-w-[1120px] max-[600px]:w-[calc(100%-36px)] page-section legal-copy">
       <section><h2>1. Scope</h2>
-        <p>Rynster includes this public website and Rynster Local, a tool that connects a compatible AI client to projects on your computer through MCP. Rynster Local 0.1.1 runs on your computer; this release has no Rynster-hosted account or project service. This notice describes these current offerings, not a future hosted product.</p>
+        <p>Rynster includes this public website and Rynster Local, a tool that connects a compatible AI client to projects on your computer through MCP. Rynster Local 0.1.2 runs on your computer; this release has no Rynster-hosted account or project service. This notice describes these current offerings, not a future hosted product.</p>
       </section>
 
       <section><h2>2. The public website</h2>
