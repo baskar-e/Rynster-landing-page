@@ -59,6 +59,17 @@ const guides: Record<string, Guide> = {
 
 export function generateStaticParams() { return Object.keys(guides).map(slug => ({ slug })); }
 
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  const guide = guides[slug];
+  if (!guide) return {};
+  return {
+    title: guide.title,
+    description: guide.intro,
+    alternates: { canonical: `/docs/${slug}` },
+  };
+}
+
 export default async function Guide({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const guide = guides[slug];

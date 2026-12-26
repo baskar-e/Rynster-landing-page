@@ -1,6 +1,11 @@
 import Link from "next/link";
 
-export const metadata = { title: "Security" };
+export const metadata = {
+  title: "Security",
+  description:
+    "Rynster Local security policy, threat model, permissions, secret guards, approval rules, and private vulnerability reporting instructions.",
+  alternates: { canonical: "/security" },
+};
 
 export default function Security() {
   return <>

@@ -6,6 +6,7 @@ export const metadata = {
   title: "How Rynster works: step-by-step setup",
   description:
     "Connect Claude to your local project with Rynster in 13 steps: register, tunnel, connect, approve.",
+  alternates: { canonical: "/how-it-works" },
 };
 
 function Diagram({ type }: { type: "flow" | "review" | "local" }) {

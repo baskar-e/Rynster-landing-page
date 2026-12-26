@@ -1,6 +1,11 @@
 import Link from "next/link";
 
-export const metadata = { title: "Privacy" };
+export const metadata = {
+  title: "Privacy",
+  description:
+    "How the Rynster website and Rynster Local handle information, local storage, audit logs, and connected AI clients.",
+  alternates: { canonical: "/privacy" },
+};
 
 export default function Privacy() {
   return <>

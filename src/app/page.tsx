@@ -1,4 +1,9 @@
+import type { Metadata } from "next";
 import Link from "next/link";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 import HomeReactions from "./home-reactions";
 import HomeFeedback from "./home-feedback";
 import HomeAgentVoting from "./home-agent-voting";

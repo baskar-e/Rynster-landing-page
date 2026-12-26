@@ -1,6 +1,11 @@
 import Link from "next/link";
 
-export const metadata = { title: "Changelog" };
+export const metadata = {
+  title: "Changelog",
+  description:
+    "Release notes and update history for the rynster npm package.",
+  alternates: { canonical: "/changelog" },
+};
 
 export default function Changelog() {
   return <>

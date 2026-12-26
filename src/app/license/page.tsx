@@ -1,6 +1,11 @@
 import Link from "next/link";
 
-export const metadata = { title: "License" };
+export const metadata = {
+  title: "License",
+  description:
+    "Rynster CLI Proprietary License v1.0 — free for personal and internal business use, including commercial and client work.",
+  alternates: { canonical: "/license" },
+};
 
 export default function License() {
   return <>

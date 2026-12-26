@@ -1,7 +1,12 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
-export const metadata = { title: "Documentation" };
+export const metadata = {
+  title: "Documentation",
+  description:
+    "Installation, quick start, AI client setup, security boundaries, and troubleshooting guides for Rynster Local.",
+  alternates: { canonical: "/docs" },
+};
 const entries = [
   ["Installation", "Install Rynster and check the basic requirements.", "/docs/installation"],
   ["Quick start", "The first steps from installing to connecting a client.", "/docs/quickstart"],
